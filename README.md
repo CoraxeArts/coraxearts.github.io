@@ -21,32 +21,5 @@ My Porfolio
 <div class="textstyle1">
 <span class="textstyle2"><br/><br/></span>  </div>
 	<script type="text/javascript">
-	var mquery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
-	if( !mquery || !mquery.matches)
-	{
-	
 
-	function rcStartAnimation(elem, animName, duration)
-	{
-	  if (!elem.classList.contains(animName))
-	  {
-	    elem.classList.add(animName);
-	    if (duration > 0) setTimeout( function() { elem.classList.remove(animName); }, duration );
-	  }
-	}
-
-	function rcSetAnimationTrigger(elemid, animName, duration, mode)
-	{
-	  var elem = document.getElementById(elemid);
-	  elem.addEventListener(mode, function() { rcStartAnimation(elem, animName, duration); });
-	}
-
-	rcSetAnimationTrigger('img_5705fe1d', "rcAnim-bounce6", 800, "mouseenter");
-	rcSetAnimationTrigger('img_24f5362d', "rcAnim-bounce6", 800, "mouseenter");
-	rcSetAnimationTrigger('img_956f2ba', "rcAnim-bounce6", 800, "mouseenter");
-	rcSetAnimationTrigger('img_62259c78', "rcAnim-bounce6", 800, "mouseenter");
-	rcSetAnimationTrigger('img_76b73786', "rcAnim-bounce6", 800, "mouseenter");
-
-	}
-	</script></body>
 </html>
